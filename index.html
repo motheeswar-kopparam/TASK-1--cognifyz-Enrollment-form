@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cognifyz Technologies - Empowering Futures with AI and ML training.">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <title>Cognifyz | Empowering Futures</title>
+</head>
+<body>
+
+    <header>
+        <img src="cognifyz-1.png" alt="Cognifyz Technologies Logo" height="50">
+        <nav class="topnav">
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#register">Register</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1 class="head">Empowering Futures, Transforming Careers.</h1>
+            <p class="para">
+                Face challenges as opportunities, much like Cognifyz Technologies navigates
+                innovation. With determination and belief in your potential,<br>every hurdle becomes a 
+                stepping stone to success.
+            </p>
+        </section>
+
+        <section id="about">
+            <article>
+                <h1 style="color: #32CD32;">Innovate or Stagnate, Technology Waits for None!</h1>
+                <p>
+                    Cognifyz Technologies leads the tech sector, delivering refined software solutions
+                    with advanced AI, ML, and Data Analytics tools. Our AI chatbot platform redefines
+                    customer support, seamlessly integrating across websites, social media, and messaging
+                    apps. Pioneering ML-based solutions enable real-time decision-making for predictive
+                    analytics, fraud detection, and recommendations.
+                </p>
+                <p>
+                    Furthermore, our comprehensive suite extends to web solutions, digital marketing,
+                    and app development. With an unwavering commitment to excellence, professionalism, and 
+                    the ever-evolving tech landscape.
+                </p>
+            </article>
+        </section>
+
+        <section class="detail" id="register">
+            <form action="#" method="POST" enctype="multipart/form-data">
+                <fieldset style="border: 2px solid #ccc; padding: 20px; border-radius: 10px;">
+                    <legend style="font-weight: bold; padding: 0 10px;">Student Registration</legend>
+
+                    <label for="fname">First Name:</label>
+                    <input type="text" id="fname" name="firstname" placeholder="John" required>
+                    
+                    <label for="lname">Surname:</label>
+                    <input type="text" id="lname" name="lastname" placeholder="Doe" required><br><br>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="john@example.com" required><br><br>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="123-456-7890"><br><br>
+
+                    <label for="address">Full Address:</label>
+                    <input type="text" id="address" name="Address" placeholder="Street, City, Zip">
+                    
+                    <label for="state">State/UT:</label>
+                    <select id="state" name="state" required>
+                        <option value="" disabled selected>Select your location</option>
+                        
+                        <optgroup label="States">
+                            <option value="Andhra Pradesh">Andhra Pradesh</option>
+                            <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                            <option value="Assam">Assam</option>
+                            <option value="Bihar">Bihar</option>
+                            <option value="Chhattisgarh">Chhattisgarh</option>
+                            <option value="Goa">Goa</option>
+                            <option value="Gujarat">Gujarat</option>
+                            <option value="Haryana">Haryana</option>
+                            <option value="Himachal Pradesh">Himachal Pradesh</option>
+                            <option value="Jharkhand">Jharkhand</option>
+                            <option value="Karnataka">Karnataka</option>
+                            <option value="Kerala">Kerala</option>
+                            <option value="Madhya Pradesh">Madhya Pradesh</option>
+                            <option value="Maharashtra">Maharashtra</option>
+                            <option value="Manipur">Manipur</option>
+                            <option value="Meghalaya">Meghalaya</option>
+                            <option value="Mizoram">Mizoram</option>
+                            <option value="Nagaland">Nagaland</option>
+                            <option value="Odisha">Odisha</option>
+                            <option value="Punjab">Punjab</option>
+                            <option value="Rajasthan">Rajasthan</option>
+                            <option value="Sikkim">Sikkim</option>
+                            <option value="Tamil Nadu">Tamil Nadu</option>
+                            <option value="Telangana">Telangana</option>
+                            <option value="Tripura">Tripura</option>
+                            <option value="Uttar Pradesh">Uttar Pradesh</option>
+                            <option value="Uttarakhand">Uttarakhand</option>
+                            <option value="West Bengal">West Bengal</option>
+                        </optgroup>
+
+                        <optgroup label="Union Territories">
+                            <option value="Andaman and Nicobar Islands">Andaman and Nicobar Islands</option>
+                            <option value="Chandigarh">Chandigarh</option>
+                            <option value="Dadra and Nagar Haveli and Daman and Diu">Dadra and Nagar Haveli and Daman and Diu</option>
+                            <option value="Delhi">Delhi</option>
+                            <option value="Jammu and Kashmir">Jammu and Kashmir</option>
+                            <option value="Ladakh">Ladakh</option>
+                            <option value="Lakshadweep">Lakshadweep</option>
+                            <option value="Puducherry">Puducherry</option>
+                        </optgroup>
+                    </select><br><br>
+
+                    <label for="course">Interested Course:</label>
+                    <input list="courses" name="course" id="course" placeholder="Type or select...">
+                    <datalist id="courses">
+                        <option value="Full Stack Web Development">
+                        <option value="Data Science">
+                        <option value="Artificial Intelligence">
+                        <option value="Machine Learning">
+                        <option value="Digital Marketing">
+                    </datalist><br><br>
+
+                    <label for="resume">Upload Resume:</label>
+                    <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required><br><br>
+
+                    <label for="intro">Short Introduction:</label><br>
+                    <textarea id="intro" name="introduction" rows="5" cols="40" placeholder="Tell us about your career goals..."></textarea><br><br>
+                    
+                    <input id="button" type="submit" value="Submit Registration">
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p style="text-align: center; margin-top: 20px; font-size: 0.8rem;">&copy; 2024 Cognifyz Technologies. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
